@@ -1,0 +1,50 @@
+{ 
+    "usuarios": [
+        { "id": 1, "nombre": "Juan Pérez", "correo": "juanperez@mail.com", "contraseña": "abc123" },
+        { "id": 2, "nombre": "Ana Gómez", "correo": "anagomez@mail.com", "contraseña": "def456" },
+        { "id": 3, "nombre": "Luis Torres", "correo": "luistorres@mail.com", "contraseña": "ghi789" },
+        { "id": 4, "nombre": "María López", "correo": "marialopez@mail.com", "contraseña": "jkl012" },
+        { "id": 5, "nombre": "Carlos Ruiz", "correo": "carlosruiz@mail.com", "contraseña": "mno345" },
+        { "id": 6, "nombre": "Sofía Ramírez", "correo": "sofiaramirez@mail.com", "contraseña": "pqr678" },
+        { "id": 7, "nombre": "Pedro Sánchez", "correo": "pedrosanchez@mail.com", "contraseña": "stu901" },
+        { "id": 8, "nombre": "Lucía Fernández", "correo": "luciafernandez@mail.com", "contraseña": "vwx234" },
+        { "id": 9, "nombre": "Miguel Castro", "correo": "miguelcastro@mail.com", "contraseña": "yz1234" },
+        { "id": 10, "nombre": "Elena Morales", "correo": "elenamorales@mail.com", "contraseña": "abcd567" }
+    ],
+
+    "productos": [
+        { "id": 1, "nombre": "Laptop", "descripcion": "Portátil 15''", "precio": 1200, "cantidad": 5 },
+        { "id": 2, "nombre": "Mouse", "descripcion": "Mouse inalámbrico", "precio": 25, "cantidad": 30 },
+        { "id": 3, "nombre": "Teclado", "descripcion": "Teclado mecánico", "precio": 60, "cantidad": 20 },
+        { "id": 4, "nombre": "Monitor", "descripcion": "Monitor 24''", "precio": 200, "cantidad": 10 },
+        { "id": 5, "nombre": "Impresora", "descripcion": "Impresora multifunción", "precio": 150, "cantidad": 8 },
+        { "id": 6, "nombre": "Tablet", "descripcion": "Tablet 10''", "precio": 300, "cantidad": 12 },
+        { "id": 7, "nombre": "Auriculares", "descripcion": "Auriculares bluetooth", "precio": 50, "cantidad": 25 },
+        { "id": 8, "nombre": "Altavoz", "descripcion": "Altavoz portátil", "precio": 40, "cantidad": 18 },
+        { "id": 9, "nombre": "Webcam", "descripcion": "Webcam HD", "precio": 35, "cantidad": 15 },
+        { "id": 10, "nombre": "Disco Duro", "descripcion": "Disco duro externo 1TB", "precio": 80, "cantidad": 14 },
+        { "id": 11, "nombre": "Memoria USB", "descripcion": "USB 64GB", "precio": 15, "cantidad": 50 },
+        { "id": 12, "nombre": "Cargador", "descripcion": "Cargador universal", "precio": 20, "cantidad": 22 },
+        { "id": 13, "nombre": "Proyector", "descripcion": "Proyector LED", "precio": 250, "cantidad": 6 },
+        { "id": 14, "nombre": "Silla", "descripcion": "Silla ergonómica", "precio": 100, "cantidad": 9 },
+        { "id": 15, "nombre": "Router", "descripcion": "Router WiFi", "precio": 70, "cantidad": 13 },
+        { "id": 16, "nombre": "Smartphone", "descripcion": "Teléfono inteligente", "precio": 500, "cantidad": 7 },
+        { "id": 17, "nombre": "Cámara", "descripcion": "Cámara digital", "precio": 350, "cantidad": 4 },
+        { "id": 18, "nombre": "Microfono", "descripcion": "Micrófono USB", "precio": 45, "cantidad": 11 },
+        { "id": 19, "nombre": "Lámpara", "descripcion": "Lámpara LED", "precio": 30, "cantidad": 17 },
+        { "id": 20, "nombre": "Ventilador", "descripcion": "Ventilador de escritorio", "precio": 55, "cantidad": 10 }
+    ],
+
+    "clientes": [
+        { "id": 1, "nombre": "Andrea Silva", "telefono": "3001234567", "direcciion": "Calle 1 #23-45", "barrio": "Centro", "ciudad": "Bogotá" },
+        { "id": 2, "nombre": "Brayan Torres", "telefono": "3012345678", "direcciion": "Carrera 2 #34-56", "barrio": "Chapinero", "ciudad": "Bogotá" },
+        { "id": 3, "nombre": "Camila Rojas", "telefono": "3023456789", "direcciion": "Calle 3 #45-67", "barrio": "Laureles", "ciudad": "Medellín" },
+        { "id": 4, "nombre": "David Gómez", "telefono": "3034567890", "direcciion": "Carrera 4 #56-78", "barrio": "El Poblado", "ciudad": "Medellín" },
+        { "id": 5, "nombre": "Esteban Díaz", "telefono": "3045678901", "direcciion": "Calle 5 #67-89", "barrio": "San Fernando", "ciudad": "Cali" },
+        { "id": 6, "nombre": "Fernanda Ruiz", "telefono": "3056789012", "direcciion": "Carrera 6 #78-90", "barrio": "Granada", "ciudad": "Cali" },
+        { "id": 7, "nombre": "Gabriel Castro", "telefono": "3067890123", "direcciion": "Calle 7 #89-01", "barrio": "Centro", "ciudad": "Barranquilla" },
+        { "id": 8, "nombre": "Helena Vargas", "telefono": "3078901234", "direcciion": "Carrera 8 #90-12", "barrio": "El Prado", "ciudad": "Barranquilla" },
+        { "id": 9, "nombre": "Iván Martínez", "telefono": "3089012345", "direcciion": "Calle 9 #12-34", "barrio": "Ciudad Jardín", "ciudad": "Bucaramanga" },
+        { "id": 10, "nombre": "Juliana Peña", "telefono": "3090123456", "direcciion": "Carrera 10 #23-45", "barrio": "Cabecera", "ciudad": "Bucaramanga" }
+    ]
+}
